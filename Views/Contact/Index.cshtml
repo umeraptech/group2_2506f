@@ -1,0 +1,199 @@
+@model KarnelTravelGuide.Models.ViewModels.ContactPageViewModel
+@{
+    ViewData["Title"] = "Contact Us & Orders";
+}
+
+<section class="ktg-page-banner">
+    <div class="container">
+        <span class="badge bg-warning text-dark mb-2">Reservations &amp; Feedback</span>
+        <h1 class="fw-bold mb-1">Contact Karnel Travels</h1>
+        <p class="mb-0 opacity-75">
+            Place an online tour, transportation, or hotel/resort order — or share your experience with our feedback form.
+        </p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        @if (!string.IsNullOrEmpty(Model.OrderSuccessReference))
+        {
+            <div class="alert alert-success border-0 shadow-sm rounded-4 p-4 mb-4">
+                <h5 class="fw-bold mb-1">Booking Order Confirmed!</h5>
+                <p class="mb-0">
+                    Thank you! Your order for <strong>@Model.OrderSuccessItem</strong> has been received.
+                    Your Reference Code is <span class="badge bg-dark fs-6">@Model.OrderSuccessReference</span>.
+                    Our concierge team will confirm itinerary details via email shortly.
+                </p>
+            </div>
+        }
+
+        @if (Model.FeedbackSuccess)
+        {
+            <div class="alert alert-info border-0 shadow-sm rounded-4 p-4 mb-4">
+                <h5 class="fw-bold mb-1">Thank You for Your Feedback!</h5>
+                <p class="mb-0">Your rating and comments have been recorded in our guest feedback directory.</p>
+            </div>
+        }
+
+        <div class="row g-4">
+            <!-- Place an Order Form -->
+            <div class="col-lg-7">
+                <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                    <h3 class="fw-bold mb-1">Place a Tour or Travel Order</h3>
+                    <p class="text-muted small mb-4">Select a package, flight/rail route, hotel, resort, or custom trip.</p>
+
+                    <form asp-action="PlaceOrder" method="post">
+                        <div asp-validation-summary="ModelOnly" class="text-danger small mb-3"></div>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label asp-for="OrderForm.CustomerName" class="form-label small fw-semibold"></label>
+                                <input asp-for="OrderForm.CustomerName" class="form-control" placeholder="Ayesha Khan" />
+                                <span asp-validation-for="OrderForm.CustomerName" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="OrderForm.CustomerEmail" class="form-label small fw-semibold"></label>
+                                <input asp-for="OrderForm.CustomerEmail" class="form-control" placeholder="ayesha@example.com" />
+                                <span asp-validation-for="OrderForm.CustomerEmail" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="OrderForm.CustomerPhone" class="form-label small fw-semibold"></label>
+                                <input asp-for="OrderForm.CustomerPhone" class="form-control" placeholder="+92-300-1234567" />
+                                <span asp-validation-for="OrderForm.CustomerPhone" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="OrderForm.OrderCategory" class="form-label small fw-semibold"></label>
+                                <select asp-for="OrderForm.OrderCategory" class="form-select">
+                                    <option value="Tour Package">Tour Package</option>
+                                    <option value="Transportation">Transportation</option>
+                                    <option value="Hotel">Hotel</option>
+                                    <option value="Resort">Resort</option>
+                                    <option value="Restaurant">Restaurant</option>
+                                    <option value="Tourist Spot">Tourist Spot</option>
+                                    <option value="Custom Itinerary">Custom Itinerary</option>
+                                </select>
+                            </div>
+                            <div class="col-md-12">
+                                <label asp-for="OrderForm.ItemName" class="form-label small fw-semibold"></label>
+                                <input asp-for="OrderForm.ItemName" list="bookableItemsList" class="form-control"
+                                       placeholder="Choose from list or type custom tour/route..." />
+                                <datalist id="bookableItemsList">
+                                    @foreach (var item in Model.BookableItems)
+                                    {
+                                        <option value="@item"></option>
+                                    }
+                                </datalist>
+                                <span asp-validation-for="OrderForm.ItemName" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="OrderForm.TravelDate" class="form-label small fw-semibold"></label>
+                                <input asp-for="OrderForm.TravelDate" type="date" class="form-control" />
+                                <span asp-validation-for="OrderForm.TravelDate" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="OrderForm.Quantity" class="form-label small fw-semibold"></label>
+                                <input asp-for="OrderForm.Quantity" type="number" min="1" max="50" class="form-control" />
+                                <span asp-validation-for="OrderForm.Quantity" class="text-danger small"></span>
+                            </div>
+                            <div class="col-12">
+                                <label asp-for="OrderForm.SpecialRequests" class="form-label small fw-semibold"></label>
+                                <textarea asp-for="OrderForm.SpecialRequests" rows="3" class="form-control"
+                                          placeholder="Room preferences, dietary needs, connecting flights, or pickup notes..."></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary fw-semibold px-4 py-2">
+                                    Submit Booking Order
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Customer Feedback Form & Direct Contact Card -->
+            <div class="col-lg-5 d-flex flex-column gap-4">
+                <div class="card border-0 shadow-sm rounded-4 p-4">
+                    <h3 class="fw-bold mb-1">Share Your Feedback</h3>
+                    <p class="text-muted small mb-3">Help us improve Karnel Travel Guide and our hospitality partners.</p>
+
+                    <form asp-action="SubmitFeedback" method="post">
+                        <div class="mb-3">
+                            <label asp-for="FeedbackForm.VisitorName" class="form-label small fw-semibold"></label>
+                            <input asp-for="FeedbackForm.VisitorName" class="form-control" placeholder="Your name" />
+                            <span asp-validation-for="FeedbackForm.VisitorName" class="text-danger small"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="FeedbackForm.Email" class="form-label small fw-semibold"></label>
+                            <input asp-for="FeedbackForm.Email" class="form-control" placeholder="you@example.com" />
+                            <span asp-validation-for="FeedbackForm.Email" class="text-danger small"></span>
+                        </div>
+                        <div class="row g-2 mb-3">
+                            <div class="col-6">
+                                <label asp-for="FeedbackForm.Rating" class="form-label small fw-semibold"></label>
+                                <select asp-for="FeedbackForm.Rating" class="form-select">
+                                    <option value="5">5 - Excellent</option>
+                                    <option value="4">4 - Very Good</option>
+                                    <option value="3">3 - Good</option>
+                                    <option value="2">2 - Fair</option>
+                                    <option value="1">1 - Needs Work</option>
+                                </select>
+                            </div>
+                            <div class="col-6">
+                                <label asp-for="FeedbackForm.Category" class="form-label small fw-semibold"></label>
+                                <select asp-for="FeedbackForm.Category" class="form-select">
+                                    <option value="Website Experience">Website Experience</option>
+                                    <option value="Tour Packages">Tour Packages</option>
+                                    <option value="Transportation">Transportation</option>
+                                    <option value="Hotels & Resorts">Hotels &amp; Resorts</option>
+                                    <option value="Customer Support">Customer Support</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="FeedbackForm.Comments" class="form-label small fw-semibold"></label>
+                            <textarea asp-for="FeedbackForm.Comments" rows="3" class="form-control"
+                                      placeholder="Tell us about your search, booking, or trip experience..."></textarea>
+                            <span asp-validation-for="FeedbackForm.Comments" class="text-danger small"></span>
+                        </div>
+                        <button type="submit" class="btn btn-warning fw-semibold w-100">
+                            Submit Feedback
+                        </button>
+                    </form>
+                </div>
+
+                <div class="card border-0 shadow-sm rounded-4 p-4 bg-white">
+                    <h5 class="fw-bold mb-2">Karnel Travels Headquarters</h5>
+                    <p class="small text-muted mb-1">Portal: <strong>http://www.Karneltravelguide.com</strong></p>
+                    <p class="small text-muted mb-1">Email: concierge@karneltravelguide.com</p>
+                    <p class="small text-muted mb-0">Support Hours: Mon &ndash; Sun, 24/7 Live Reservations</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Published Recent Feedback -->
+        @if (Model.PublishedFeedbacks.Any())
+        {
+            <div class="mt-5">
+                <h4 class="fw-bold mb-3">Recent Visitor Feedback</h4>
+                <div class="row g-3">
+                    @foreach (var fb in Model.PublishedFeedbacks)
+                    {
+                        <div class="col-md-4">
+                            <div class="card border-0 shadow-sm rounded-4 h-100 p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-1">
+                                    <span class="fw-bold small">@fb.VisitorName</span>
+                                    <span class="ktg-stars">@(new string('★', fb.Rating))</span>
+                                </div>
+                                <div class="text-muted mb-2" style="font-size: 0.75rem;">@fb.Category &bull; @fb.SubmittedAt.ToString("MMM dd, yyyy")</div>
+                                <p class="small text-secondary mb-0">"@fb.Comments"</p>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

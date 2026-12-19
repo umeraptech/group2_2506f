@@ -1,0 +1,88 @@
+@model KarnelTravelGuide.Models.ViewModels.SearchViewModel
+@{
+    ViewData["Title"] = "Search";
+}
+
+<section class="ktg-page-banner">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+        <div>
+            <h1 class="fw-bold mb-1">Search Karnel Travel Guide</h1>
+            <p class="mb-0 opacity-75">
+                Search tourist spots (beaches, monuments, mountains) as well as hotels, restaurants, and resorts by location, price, quality, quantity, and availability.
+            </p>
+        </div>
+        <!-- Prominent Link to Advanced Search Page as required by specification -->
+        <a asp-action="Advanced" class="btn btn-warning fw-semibold px-4 flex-shrink-0">
+            Advanced Search &rarr;
+        </a>
+    </div>
+</section>
+
+<section class="py-4">
+    <div class="container">
+        <form asp-action="Index" method="get" class="card border-0 shadow-sm rounded-4 p-4 mb-4">
+            <div class="row g-3 align-items-end">
+                <div class="col-md-4">
+                    <label class="form-label small fw-semibold">Keyword (Beaches, Monuments, Name...)</label>
+                    <input asp-for="Query" class="form-control" placeholder="e.g., Hunza, Skardu, Lahore, Beach, Rail" />
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label small fw-semibold">Category</label>
+                    <select asp-for="Category" class="form-select">
+                        <option value="All">All</option>
+                        <option value="TouristSpots">Tourist Spots</option>
+                        <option value="Hotels">Hotels</option>
+                        <option value="Restaurants">Restaurants</option>
+                        <option value="Resorts">Resorts</option>
+                        <option value="Travel">Transportation</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label small fw-semibold">Location</label>
+                    <select asp-for="Location" class="form-select">
+                        <option value="">Any Location</option>
+                        @foreach (var loc in Model.AvailableLocations)
+                        {
+                            <option value="@loc">@loc</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label small fw-semibold">Max Price ($)</label>
+                    <input asp-for="MaxPrice" type="number" class="form-control" min="0" placeholder="Any" />
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label small fw-semibold">Min Quality</label>
+                    <select asp-for="MinQuality" class="form-select">
+                        <option value="">Any Stars</option>
+                        <option value="5">5 Stars</option>
+                        <option value="4">4+ Stars</option>
+                        <option value="3">3+ Stars</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label small fw-semibold">Min Quantity (Rooms/Seats/Guests)</label>
+                    <input asp-for="MinQuantity" type="number" class="form-control" min="1" placeholder="e.g. 2" />
+                </div>
+                <div class="col-md-3">
+                    <div class="form-check pt-2">
+                        <input asp-for="OnlyAvailable" class="form-check-input" />
+                        <label asp-for="OnlyAvailable" class="form-check-label small fw-semibold">
+                            Available Only
+                        </label>
+                    </div>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a asp-action="Advanced" class="btn btn-outline-secondary me-2">
+                        Go to Advanced Search
+                    </a>
+                    <button type="submit" class="btn btn-primary fw-semibold px-4">
+                        Search Now
+                    </button>
+                </div>
+            </div>
+        </form>
+
+        <partial name="_SearchResultsPartial" model="Model" />
+    </div>
+</section>

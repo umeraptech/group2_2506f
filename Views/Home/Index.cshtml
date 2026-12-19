@@ -1,0 +1,254 @@
+﻿@model KarnelTravelGuide.Models.ViewModels.HomeViewModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<!-- Hero Section with Direct Search Integration -->
+<section class="ktg-hero">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+                <span class="badge bg-warning text-dark fw-semibold mb-3 px-3 py-2">
+                    Welcome to http://www.Karneltravelguide.com
+                </span>
+                <h1 class="display-5 fw-bold mb-3">
+                    Explore Pakistan's Iconic Destinations, Seamless Transport &amp; Handpicked Stays
+                </h1>
+                <p class="lead text-light opacity-75 mb-4">
+                    Karnel Travels connects travelers across Pakistan with curated tourist spots, domestic flights &amp; rail,
+                    boutique hotels, signature dining, and scenic mountain &amp; lakefront resorts.
+                </p>
+                <div class="row g-3 mb-3">
+                    <div class="col-6 col-sm-3">
+                        <div class="ktg-stat-pill text-center">
+                            <div class="fs-4 fw-bold text-warning">@Model.TotalSpotsCount+</div>
+                            <div class="small text-light opacity-75">Tourist Spots</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-3">
+                        <div class="ktg-stat-pill text-center">
+                            <div class="fs-4 fw-bold text-warning">@Model.TotalTravelRoutesCount+</div>
+                            <div class="small text-light opacity-75">Travel Routes</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-3">
+                        <div class="ktg-stat-pill text-center">
+                            <div class="fs-4 fw-bold text-warning">@Model.TotalHotelsCount+</div>
+                            <div class="small text-light opacity-75">Hotels</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-sm-3">
+                        <div class="ktg-stat-pill text-center">
+                            <div class="fs-4 fw-bold text-warning">@Model.TotalResortsCount+</div>
+                            <div class="small text-light opacity-75">Resorts</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Search Card linking directly to Search & Advanced Search -->
+            <div class="col-lg-5">
+                <div class="ktg-search-glass">
+                    <h4 class="fw-bold mb-1">Find Your Next Journey</h4>
+                    <p class="text-muted small mb-3">Search destinations, hotels, restaurants, resorts, or transport</p>
+                    <form asp-controller="Search" asp-action="Index" method="get">
+                        <div class="mb-3">
+                            <label class="form-label small fw-semibold">Keyword or Destination</label>
+                            <input type="text" name="Query" class="form-control" placeholder="e.g. Hunza, Skardu, Lahore, Beach, Rail..." />
+                        </div>
+                        <div class="row g-2 mb-3">
+                            <div class="col-sm-6">
+                                <label class="form-label small fw-semibold">Category</label>
+                                <select name="Category" class="form-select">
+                                    <option value="All">All Categories</option>
+                                    <option value="TouristSpots">Tourist Spots</option>
+                                    <option value="Hotels">Hotels</option>
+                                    <option value="Restaurants">Restaurants</option>
+                                    <option value="Resorts">Resorts</option>
+                                    <option value="Travel">Transportation</option>
+                                </select>
+                            </div>
+                            <div class="col-sm-6">
+                                <label class="form-label small fw-semibold">Max Budget (USD)</label>
+                                <input type="number" name="MaxPrice" class="form-control" min="0" placeholder="e.g. 500" />
+                            </div>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary fw-semibold py-2">
+                                Search Travel Guide
+                            </button>
+                            <a asp-controller="Search" asp-action="Advanced" class="btn btn-outline-secondary btn-sm">
+                                Open Advanced Multi-Criteria Search &rarr;
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 5 Required Information Hub Shortcuts -->
+<section class="py-5 bg-white border-bottom">
+    <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end mb-4">
+            <div>
+                <h2 class="fw-bold mb-1">Browse Travel Information</h2>
+                <p class="text-muted mb-0">Explore all five service pillars curated by Karnel Travels</p>
+            </div>
+            <a asp-controller="Information" asp-action="Index" class="btn btn-outline-primary btn-sm fw-semibold">
+                View Information Hub
+            </a>
+        </div>
+        <div class="row g-3 row-cols-1 row-cols-sm-2 row-cols-lg-5">
+            <div class="col">
+                <a class="ktg-info-tile" asp-controller="Information" asp-action="TouristSpots">
+                    <span class="badge bg-primary-subtle text-primary mb-2">Destinations</span>
+                    <h6 class="fw-bold mb-1">Tourist Spots</h6>
+                    <p class="small text-muted mb-0">Beaches, monuments, islands &amp; mountain wonders.</p>
+                </a>
+            </div>
+            <div class="col">
+                <a class="ktg-info-tile" asp-controller="Information" asp-action="Travel">
+                    <span class="badge bg-info-subtle text-info-emphasis mb-2">Transit</span>
+                    <h6 class="fw-bold mb-1">Travel Information</h6>
+                    <p class="small text-muted mb-0">Flights, high-speed rail, coaches &amp; ferries.</p>
+                </a>
+            </div>
+            <div class="col">
+                <a class="ktg-info-tile" asp-controller="Information" asp-action="Hotels">
+                    <span class="badge bg-indigo-subtle text-primary mb-2">Stays</span>
+                    <h6 class="fw-bold mb-1">Hotel Information</h6>
+                    <p class="small text-muted mb-0">Boutique &amp; 5-star city hotels with live rooms.</p>
+                </a>
+            </div>
+            <div class="col">
+                <a class="ktg-info-tile" asp-controller="Information" asp-action="Restaurants">
+                    <span class="badge bg-danger-subtle text-danger mb-2">Dining</span>
+                    <h6 class="fw-bold mb-1">Restaurant Info</h6>
+                    <p class="small text-muted mb-0">Fine dining, local bistros &amp; coastal cuisine.</p>
+                </a>
+            </div>
+            <div class="col">
+                <a class="ktg-info-tile" asp-controller="Information" asp-action="Resorts">
+                    <span class="badge bg-success-subtle text-success mb-2">Retreats</span>
+                    <h6 class="fw-bold mb-1">Resorts Info</h6>
+                    <p class="small text-muted mb-0">Lakefront cottages, pine retreats &amp; eco-lodges.</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Tourist Spots -->
+<section class="py-5">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+            <div>
+                <h2 class="fw-bold mb-1">Featured Tourist Spots</h2>
+                <p class="text-muted mb-0">Top-rated beaches, monuments, islands, and mountain peaks</p>
+            </div>
+            <a asp-controller="Information" asp-action="TouristSpots" class="btn btn-outline-dark btn-sm">All Tourist Spots</a>
+        </div>
+        <div class="row g-4">
+            @foreach (var spot in Model.FeaturedSpots)
+            {
+                <div class="col-md-6 col-lg-3">
+                    <div class="ktg-card">
+                        <img src="@spot.ImageUrl" alt="@spot.Name" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/spot-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-light text-dark border text-truncate">@spot.Category</span>
+                                <span class="ktg-stars flex-shrink-0">@(new string('★', spot.QualityStars))</span>
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@spot.Name">@spot.Name</h5>
+                            <p class="small text-muted mb-2">@spot.Location, @spot.Country</p>
+                            <p class="small flex-grow-1">@spot.Description</p>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top mt-2">
+                                <span class="fw-bold text-primary">$@spot.EntryFee.ToString("N0") <small class="text-muted fw-normal">entry</small></span>
+                                <a asp-controller="Contact" asp-action="Index" asp-route-category="Tourist Spot" asp-route-item="@spot.Name"
+                                   class="btn btn-sm btn-outline-primary flex-shrink-0">Book Tour</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- Tour Packages & Exclusive Discounts -->
+<section class="py-5 bg-white border-top border-bottom">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+            <div>
+                <h2 class="fw-bold mb-1">Exclusive Tour Packages &amp; Discounts</h2>
+                <p class="text-muted mb-0">Combined transportation, accommodation, and guided experiences</p>
+            </div>
+            <a asp-controller="Information" asp-action="Index" class="btn btn-outline-primary btn-sm">See All Packages</a>
+        </div>
+        <div class="row g-4">
+            @foreach (var pkg in Model.FeaturedPackages)
+            {
+                <div class="col-md-6 col-lg-3">
+                    <div class="ktg-card">
+                        <img src="@pkg.ImageUrl" alt="@pkg.Title" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/package-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="ktg-badge-discount">SAVE @pkg.DiscountPercent%</span>
+                                <span class="small text-muted fw-semibold">@pkg.DurationDays Days</span>
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@pkg.Title">@pkg.Title</h5>
+                            <p class="small text-muted mb-2">@pkg.Destination</p>
+                            <p class="small flex-grow-1">@pkg.IncludesSummary</p>
+                            <div class="pt-2 border-top mt-2 d-flex justify-content-between align-items-center gap-2">
+                                <div>
+                                    <span class="text-muted text-decoration-line-through small">$@pkg.OriginalPrice.ToString("N0")</span>
+                                    <div class="fw-bold fs-5 text-success">$@pkg.DiscountedPrice.ToString("N0")</div>
+                                </div>
+                                <a asp-controller="Contact" asp-action="Index" asp-route-category="Tour Package" asp-route-item="@pkg.Title"
+                                   class="btn btn-sm btn-warning fw-semibold flex-shrink-0">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- Traveler Testimonials & CTA -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4 align-items-center">
+            <div class="col-lg-4">
+                <h2 class="fw-bold mb-2">Traveler Feedback</h2>
+                <p class="text-muted mb-3">
+                    Real ratings submitted by visitors using our search, packages, and reservations portal.
+                </p>
+                <a asp-controller="Contact" asp-action="Index" class="btn btn-primary fw-semibold">
+                    Place an Order or Leave Feedback
+                </a>
+            </div>
+            <div class="col-lg-8">
+                <div class="row g-3">
+                    @foreach (var fb in Model.RecentFeedbacks)
+                    {
+                        <div class="col-md-4">
+                            <div class="card border-0 shadow-sm h-100 rounded-4">
+                                <div class="card-body">
+                                    <div class="ktg-stars mb-2">@(new string('★', fb.Rating))</div>
+                                    <p class="small text-secondary mb-3">"@fb.Comments"</p>
+                                    <div class="fw-bold small">@fb.VisitorName</div>
+                                    <div class="text-muted" style="font-size: 0.75rem;">@fb.Category</div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

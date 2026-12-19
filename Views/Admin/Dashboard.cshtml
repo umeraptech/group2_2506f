@@ -1,0 +1,198 @@
+@model KarnelTravelGuide.Models.ViewModels.AdminDashboardViewModel
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<section class="ktg-page-banner">
+    <div class="container d-flex justify-content-between align-items-center">
+        <div>
+            <span class="badge bg-warning text-dark mb-1">Operations Console</span>
+            <h1 class="fw-bold mb-0">Karnel Travel Guide Admin</h1>
+        </div>
+        <form asp-action="Logout" method="post">
+            <button type="submit" class="btn btn-outline-light btn-sm">Sign Out</button>
+        </form>
+    </div>
+</section>
+
+<section class="py-4">
+    <div class="container">
+        @if (TempData["AdminMessage"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show rounded-3">
+                @TempData["AdminMessage"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+
+        <!-- Summary Metrics -->
+        <div class="row g-3 mb-4">
+            <div class="col-6 col-md-3">
+                <div class="card border-0 shadow-sm rounded-4 p-3">
+                    <div class="small text-muted">Booking Orders</div>
+                    <div class="fs-3 fw-bold text-primary">@Model.Orders.Count</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card border-0 shadow-sm rounded-4 p-3">
+                    <div class="small text-muted">Customer Feedbacks</div>
+                    <div class="fs-3 fw-bold text-success">@Model.Feedbacks.Count</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card border-0 shadow-sm rounded-4 p-3">
+                    <div class="small text-muted">Tourist Spots</div>
+                    <div class="fs-3 fw-bold">@Model.TouristSpots.Count</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card border-0 shadow-sm rounded-4 p-3">
+                    <div class="small text-muted">Hotels &amp; Resorts</div>
+                    <div class="fs-3 fw-bold">@(Model.Hotels.Count + Model.Resorts.Count)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Customer Orders Table -->
+        <div class="card border-0 shadow-sm rounded-4 p-4 mb-4">
+            <h4 class="fw-bold mb-3">Customer Booking Orders</h4>
+            <div class="table-responsive">
+                <table class="table table-hover align-middle small">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Ref #</th>
+                            <th>Customer</th>
+                            <th>Category &amp; Item</th>
+                            <th>Travel Date</th>
+                            <th>Qty</th>
+                            <th>Est. Total</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var o in Model.Orders)
+                        {
+                            <tr>
+                                <td class="fw-semibold">@o.OrderReference</td>
+                                <td>@o.CustomerName<br /><span class="text-muted">@o.CustomerEmail</span></td>
+                                <td><span class="badge bg-light text-dark border">@o.OrderCategory</span><br />@o.ItemName</td>
+                                <td>@o.TravelDate.ToString("yyyy-MM-dd")</td>
+                                <td>@o.Quantity</td>
+                                <td class="fw-bold">$@o.EstimatedTotal.ToString("N0")</td>
+                                <td>
+                                    <span class="badge @(o.Status == "Confirmed" ? "bg-success" : o.Status == "Cancelled" ? "bg-danger" : "bg-warning text-dark")">
+                                        @o.Status
+                                    </span>
+                                </td>
+                                <td>
+                                    <form asp-action="UpdateOrderStatus" method="post" class="d-flex gap-1">
+                                        <input type="hidden" name="id" value="@o.Id" />
+                                        <select name="status" class="form-select form-select-sm" style="width: 120px;">
+                                            <option value="Pending" selected="@(o.Status == "Pending")">Pending</option>
+                                            <option value="Confirmed" selected="@(o.Status == "Confirmed")">Confirmed</option>
+                                            <option value="Completed" selected="@(o.Status == "Completed")">Completed</option>
+                                            <option value="Cancelled" selected="@(o.Status == "Cancelled")">Cancelled</option>
+                                        </select>
+                                        <button type="submit" class="btn btn-sm btn-primary">Save</button>
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Manage Catalog Forms -->
+        <div class="row g-4 mb-4">
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                    <h5 class="fw-bold mb-3">Add Tourist Spot</h5>
+                    <form asp-action="AddTouristSpot" method="post" class="d-grid gap-2">
+                        <input name="Name" class="form-control form-control-sm" placeholder="Spot Name" required />
+                        <div class="row g-2">
+                            <div class="col"><input name="Location" class="form-control form-control-sm" placeholder="City (e.g. Hunza)" required /></div>
+                            <div class="col"><input name="Country" class="form-control form-control-sm" placeholder="Country" value="Pakistan" required /></div>
+                        </div>
+                        <div class="row g-2">
+                            <div class="col">
+                                <select name="Category" class="form-select form-select-sm">
+                                    <option>Beaches</option><option>Monuments</option><option>Mountains</option><option>Islands</option><option>Cultural Heritage</option>
+                                </select>
+                            </div>
+                            <div class="col"><input name="EntryFee" type="number" step="0.01" class="form-control form-control-sm" placeholder="Entry Fee ($)" required /></div>
+                        </div>
+                        <textarea name="Description" rows="2" class="form-control form-control-sm" placeholder="Description" required></textarea>
+                        <button type="submit" class="btn btn-sm btn-primary fw-semibold">Add Spot</button>
+                    </form>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                    <h5 class="fw-bold mb-3">Add Hotel</h5>
+                    <form asp-action="AddHotel" method="post" class="d-grid gap-2">
+                        <input name="Name" class="form-control form-control-sm" placeholder="Hotel Name" required />
+                        <div class="row g-2">
+                            <div class="col"><input name="Location" class="form-control form-control-sm" placeholder="City (e.g. Hunza)" required /></div>
+                            <div class="col"><input name="Country" class="form-control form-control-sm" placeholder="Country" value="Pakistan" required /></div>
+                        </div>
+                        <div class="row g-2">
+                            <div class="col"><input name="PricePerNight" type="number" step="0.01" class="form-control form-control-sm" placeholder="Price/Night ($)" required /></div>
+                            <div class="col"><input name="RoomQuantity" type="number" class="form-control form-control-sm" placeholder="Rooms" value="10" required /></div>
+                        </div>
+                        <textarea name="Description" rows="2" class="form-control form-control-sm" placeholder="Description" required></textarea>
+                        <button type="submit" class="btn btn-sm btn-primary fw-semibold">Add Hotel</button>
+                    </form>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                    <h5 class="fw-bold mb-3">Add Travel Route</h5>
+                    <form asp-action="AddTravelOption" method="post" class="d-grid gap-2">
+                        <input name="Title" class="form-control form-control-sm" placeholder="Route Title" required />
+                        <div class="row g-2">
+                            <div class="col"><input name="OriginCity" class="form-control form-control-sm" placeholder="Origin" required /></div>
+                            <div class="col"><input name="DestinationCity" class="form-control form-control-sm" placeholder="Destination" required /></div>
+                        </div>
+                        <div class="row g-2">
+                            <div class="col">
+                                <select name="TransportType" class="form-select form-select-sm">
+                                    <option>Flight</option><option>High-Speed Rail</option><option>Luxury Coach</option><option>Cruise &amp; Ferry</option>
+                                </select>
+                            </div>
+                            <div class="col"><input name="Duration" class="form-control form-control-sm" placeholder="e.g. 2h 30m" required /></div>
+                            <div class="col"><input name="Price" type="number" step="0.01" class="form-control form-control-sm" placeholder="Price ($)" required /></div>
+                        </div>
+                        <textarea name="Description" rows="2" class="form-control form-control-sm" placeholder="Description" required></textarea>
+                        <button type="submit" class="btn btn-sm btn-primary fw-semibold">Add Travel Route</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Customer Feedback Table -->
+        <div class="card border-0 shadow-sm rounded-4 p-4">
+            <h4 class="fw-bold mb-3">Visitor Feedback Log</h4>
+            <div class="table-responsive">
+                <table class="table table-sm align-middle small">
+                    <thead class="table-light">
+                        <tr><th>Visitor</th><th>Topic</th><th>Rating</th><th>Comments</th><th>Submitted</th></tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var fb in Model.Feedbacks)
+                        {
+                            <tr>
+                                <td class="fw-semibold">@fb.VisitorName<br /><span class="text-muted">@fb.Email</span></td>
+                                <td>@fb.Category</td>
+                                <td class="ktg-stars">@(new string('★', fb.Rating))</td>
+                                <td>@fb.Comments</td>
+                                <td>@fb.SubmittedAt.ToString("yyyy-MM-dd")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>

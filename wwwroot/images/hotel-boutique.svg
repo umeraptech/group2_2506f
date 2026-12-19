@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="280" fill="url(#g)"/>
+  <rect x="350" y="80" width="120" height="180" rx="8" fill="#f3e8ff" opacity="0.25"/><rect x="372" y="104" width="20" height="22" rx="3" fill="#f3e8ff" opacity="0.65"/><rect x="406" y="104" width="20" height="22" rx="3" fill="#f3e8ff" opacity="0.65"/><rect x="372" y="140" width="20" height="22" rx="3" fill="#f3e8ff" opacity="0.65"/><rect x="406" y="140" width="20" height="22" rx="3" fill="#f3e8ff" opacity="0.65"/><rect x="372" y="176" width="20" height="22" rx="3" fill="#f3e8ff" opacity="0.65"/><rect x="406" y="176" width="20" height="22" rx="3" fill="#f3e8ff" opacity="0.65"/>
+  <rect x="32" y="34" width="175" height="28" rx="14" fill="rgba(255,255,255,0.2)"/>
+  <text x="48" y="53" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#ffffff">HERITAGE HOTEL</text>
+  <text x="32" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Boutique Stay</text>
+  <text x="32" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.85)">Karnel Travel Guide Curated Collection</text>
+</svg>

@@ -1,0 +1,1171 @@
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\appsettings.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.runtime.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.endpoints.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.exe
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.deps.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.runtimeconfig.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.pdb
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.csproj.AssemblyReference.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfoInputs.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfo.cs
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cs
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\scopedcss\bundle\KarnelTravelGuide.styles.css
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\scopedcss\projectbundle\KarnelTravelGuide.bundle.scp.css
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\KarnelTr.9827436B.Up2Date
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\refint\KarnelTravelGuide.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.pdb
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.genruntimeconfig.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\KarnelTravelGuide\obj\Debug\net8.0\ref\KarnelTravelGuide.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\appsettings.Development.json
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\appsettings.json
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.endpoints.json
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.runtime.json
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.exe
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.deps.json
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.runtimeconfig.json
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.pdb
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Azure.Core.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Azure.Identity.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Humanizer.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.ClientModel.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.CodeDom.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.Memory.Data.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\New folder\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.csproj.AssemblyReference.cache
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.GeneratedMSBuildEditorConfig.editorconfig
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfoInputs.cache
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfo.cs
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.csproj.CoreCompileInputs.cache
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.MvcApplicationPartsAssemblyInfo.cache
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cache
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cs
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\scopedcss\bundle\KarnelTravelGuide.styles.css
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\scopedcss\projectbundle\KarnelTravelGuide.bundle.scp.css
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.json
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.development.json
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\swae.build.ex.cache
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\KarnelTr.9827436B.Up2Date
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.dll
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\refint\KarnelTravelGuide.dll
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.pdb
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.genruntimeconfig.cache
+C:\New folder\KarnelTravelGuide\obj\Debug\net8.0\ref\KarnelTravelGuide.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\appsettings.Development.json
+D:\KarnelTravelGuide\bin\Debug\net8.0\appsettings.json
+D:\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.endpoints.json
+D:\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.runtime.json
+D:\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.exe
+D:\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.deps.json
+D:\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.runtimeconfig.json
+D:\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.pdb
+D:\KarnelTravelGuide\bin\Debug\net8.0\Azure.Core.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Azure.Identity.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Humanizer.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.ClientModel.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.CodeDom.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.Memory.Data.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.csproj.AssemblyReference.cache
+D:\KarnelTravelGuide\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.GeneratedMSBuildEditorConfig.editorconfig
+D:\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfoInputs.cache
+D:\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfo.cs
+D:\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.csproj.CoreCompileInputs.cache
+D:\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.MvcApplicationPartsAssemblyInfo.cache
+D:\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cache
+D:\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cs
+D:\KarnelTravelGuide\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\KarnelTravelGuide\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\KarnelTravelGuide\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\KarnelTravelGuide\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\KarnelTravelGuide\obj\Debug\net8.0\scopedcss\bundle\KarnelTravelGuide.styles.css
+D:\KarnelTravelGuide\obj\Debug\net8.0\scopedcss\projectbundle\KarnelTravelGuide.bundle.scp.css
+D:\KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.json
+D:\KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.development.json
+D:\KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\KarnelTravelGuide\obj\Debug\net8.0\swae.build.ex.cache
+D:\KarnelTravelGuide\obj\Debug\net8.0\KarnelTr.9827436B.Up2Date
+D:\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.dll
+D:\KarnelTravelGuide\obj\Debug\net8.0\refint\KarnelTravelGuide.dll
+D:\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.pdb
+D:\KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.genruntimeconfig.cache
+D:\KarnelTravelGuide\obj\Debug\net8.0\ref\KarnelTravelGuide.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\appsettings.Development.json
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\appsettings.json
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.endpoints.json
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.runtime.json
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.exe
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.deps.json
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.runtimeconfig.json
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.pdb
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Azure.Core.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Azure.Identity.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Humanizer.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.ClientModel.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.CodeDom.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Memory.Data.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.csproj.AssemblyReference.cache
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.GeneratedMSBuildEditorConfig.editorconfig
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfoInputs.cache
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfo.cs
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.csproj.CoreCompileInputs.cache
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.MvcApplicationPartsAssemblyInfo.cache
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cache
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cs
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\scopedcss\bundle\KarnelTravelGuide.styles.css
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\scopedcss\projectbundle\KarnelTravelGuide.bundle.scp.css
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.json
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.development.json
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\swae.build.ex.cache
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTr.9827436B.Up2Date
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.dll
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\refint\KarnelTravelGuide.dll
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.pdb
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.genruntimeconfig.cache
+D:\zamair KarnelTravelGuide\obj\Debug\net8.0\ref\KarnelTravelGuide.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\appsettings.Development.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\appsettings.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.runtime.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.endpoints.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.exe
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.deps.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.runtimeconfig.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.pdb
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Azure.Core.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Azure.Identity.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Humanizer.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\Mono.TextTemplating.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.ClientModel.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.CodeDom.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Convention.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Hosting.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Runtime.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.TypedParts.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Drawing.Common.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Memory.Data.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Runtime.Caching.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Security.Permissions.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Windows.Extensions.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.csproj.AssemblyReference.cache
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\rpswa.dswa.cache.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.GeneratedMSBuildEditorConfig.editorconfig
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfoInputs.cache
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfo.cs
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.csproj.CoreCompileInputs.cache
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.MvcApplicationPartsAssemblyInfo.cache
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cache
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cs
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\rjimswa.dswa.cache.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\scopedcss\bundle\KarnelTravelGuide.styles.css
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\scopedcss\projectbundle\KarnelTravelGuide.bundle.scp.css
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.json.cache
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.development.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\swae.build.ex.cache
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTr.9827436B.Up2Date
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\refint\KarnelTravelGuide.dll
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.pdb
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.genruntimeconfig.cache
+d:\zamair E PROJECT\Project\zamair KarnelTravelGuide\obj\Debug\net8.0\ref\KarnelTravelGuide.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\appsettings.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.runtime.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.endpoints.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.exe
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.deps.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.runtimeconfig.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\KarnelTravelGuide.pdb
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfoInputs.cache
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfo.cs
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cache
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cs
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\scopedcss\bundle\KarnelTravelGuide.styles.css
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\scopedcss\projectbundle\KarnelTravelGuide.bundle.scp.css
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTr.9827436B.Up2Date
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\refint\KarnelTravelGuide.dll
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.pdb
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\KarnelTravelGuide.genruntimeconfig.cache
+C:\Users\Administrator\Downloads\zamair KarnelTravelGuide\obj\Debug\net8.0\ref\KarnelTravelGuide.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\appsettings.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.endpoints.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.runtime.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.exe
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.deps.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.runtimeconfig.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.pdb
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.csproj.AssemblyReference.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfoInputs.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfo.cs
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cs
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\scopedcss\bundle\KarnelTravelGuide.styles.css
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\scopedcss\projectbundle\KarnelTravelGuide.bundle.scp.css
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTr.9827436B.Up2Date
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\refint\KarnelTravelGuide.dll
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.pdb
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.genruntimeconfig.cache
+C:\Users\Administrator\.gemini\antigravity\scratch\zamair-e-project\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\ref\KarnelTravelGuide.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\appsettings.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.endpoints.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.staticwebassets.runtime.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.exe
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.deps.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.runtimeconfig.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\KarnelTravelGuide.pdb
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.csproj.AssemblyReference.cache
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfoInputs.cache
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.AssemblyInfo.cs
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cache
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.RazorAssemblyInfo.cs
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\scopedcss\bundle\KarnelTravelGuide.styles.css
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\scopedcss\projectbundle\KarnelTravelGuide.bundle.scp.css
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTr.9827436B.Up2Date
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\refint\KarnelTravelGuide.dll
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.pdb
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\KarnelTravelGuide.genruntimeconfig.cache
+C:\Users\Administrator\Downloads\zamair E PROJECT 3rd Semester\Project\zamair KarnelTravelGuide E PROJECT 3RD Semester\obj\Debug\net8.0\ref\KarnelTravelGuide.dll

@@ -1,0 +1,194 @@
+@model KarnelTravelGuide.Models.ViewModels.SearchViewModel
+
+@if (Model.TotalResults == 0)
+{
+    <div class="alert alert-light border text-center py-5 rounded-4 shadow-sm">
+        <h5 class="fw-bold mb-2">No matching listings found</h5>
+        <p class="text-muted mb-3">Try broadening your location, increasing your max price, or unchecking availability filters.</p>
+        <a asp-action="Advanced" class="btn btn-outline-primary btn-sm">Reset Filters in Advanced Search</a>
+    </div>
+}
+else
+{
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <span class="fw-semibold text-secondary">Showing <strong>@Model.TotalResults</strong> matching results</span>
+    </div>
+
+    @if (Model.TouristSpots.Any())
+    {
+        <h4 class="fw-bold mt-4 mb-3">Tourist Spots (@Model.TouristSpots.Count)</h4>
+        <div class="row g-4 mb-4">
+            @foreach (var s in Model.TouristSpots)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="ktg-card">
+                        <img src="@s.ImageUrl" alt="@s.Name" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/spot-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-primary-subtle text-primary text-truncate">@s.Category</span>
+                                <span class="ktg-stars flex-shrink-0">@(new string('★', s.QualityStars))</span>
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@s.Name">@s.Name</h5>
+                            <p class="small text-muted mb-2">@s.Location, @s.Country &bull; Best: @s.BestSeason</p>
+                            <p class="small flex-grow-1">@s.Description</p>
+                            <div class="small text-muted mb-2">
+                                Capacity: <strong>@s.GroupCapacity</strong> guests &bull;
+                                Status: <span class="fw-semibold @(s.IsAvailable ? "text-success" : "text-danger")">@(s.IsAvailable ? "Available" : "Seasonal Hold")</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <span class="fw-bold text-primary">$@s.EntryFee.ToString("N0")</span>
+                                <a asp-controller="Contact" asp-action="Index" asp-route-category="Tourist Spot" asp-route-item="@s.Name"
+                                   class="btn btn-sm btn-outline-primary flex-shrink-0">Book Visit</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+
+    @if (Model.Hotels.Any())
+    {
+        <h4 class="fw-bold mt-4 mb-3">Hotels (@Model.Hotels.Count)</h4>
+        <div class="row g-4 mb-4">
+            @foreach (var h in Model.Hotels)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="ktg-card">
+                        <img src="@h.ImageUrl" alt="@h.Name" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/hotel-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-light text-dark border text-truncate">@h.QualityLabel</span>
+                                <span class="ktg-stars flex-shrink-0">@(new string('★', h.QualityStars))</span>
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@h.Name">@h.Name</h5>
+                            <p class="small text-muted mb-2">@h.Location, @h.Country</p>
+                            <p class="small flex-grow-1">@h.Description</p>
+                            <div class="small text-muted mb-2">
+                                Rooms: <strong>@h.RoomQuantity</strong> &bull;
+                                <span class="fw-semibold @(h.IsAvailable && h.RoomQuantity > 0 ? "text-success" : "text-danger")">
+                                    @(h.IsAvailable && h.RoomQuantity > 0 ? "Available" : "Sold Out")
+                                </span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <span class="fw-bold text-primary">$@h.PricePerNight.ToString("N0") <small class="text-muted fw-normal">/night</small></span>
+                                <a asp-controller="Contact" asp-action="Index" asp-route-category="Hotel" asp-route-item="@h.Name"
+                                   class="btn btn-sm btn-outline-primary flex-shrink-0">Reserve Room</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+
+    @if (Model.Restaurants.Any())
+    {
+        <h4 class="fw-bold mt-4 mb-3">Restaurants (@Model.Restaurants.Count)</h4>
+        <div class="row g-4 mb-4">
+            @foreach (var r in Model.Restaurants)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="ktg-card">
+                        <img src="@r.ImageUrl" alt="@r.Name" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/restaurant-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-danger-subtle text-danger text-truncate">@r.Cuisine</span>
+                                <span class="ktg-stars flex-shrink-0">@(new string('★', r.QualityStars))</span>
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@r.Name">@r.Name</h5>
+                            <p class="small text-muted mb-2">@r.Location, @r.Country</p>
+                            <p class="small flex-grow-1">@r.Description</p>
+                            <div class="small text-muted mb-2">
+                                Seats: <strong>@r.SeatingQuantity</strong> &bull;
+                                <span class="fw-semibold @(r.IsAvailable && r.SeatingQuantity > 0 ? "text-success" : "text-danger")">
+                                    @(r.IsAvailable && r.SeatingQuantity > 0 ? "Tables Open" : "Fully Booked")
+                                </span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <span class="fw-bold text-primary">$@r.AveragePrice.ToString("N0") <small class="text-muted fw-normal">avg/guest</small></span>
+                                <a asp-controller="Contact" asp-action="Index" asp-route-category="Restaurant" asp-route-item="@r.Name"
+                                   class="btn btn-sm btn-outline-primary flex-shrink-0">Reserve Table</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+
+    @if (Model.Resorts.Any())
+    {
+        <h4 class="fw-bold mt-4 mb-3">Resorts (@Model.Resorts.Count)</h4>
+        <div class="row g-4 mb-4">
+            @foreach (var res in Model.Resorts)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="ktg-card">
+                        <img src="@res.ImageUrl" alt="@res.Name" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/resort-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-success-subtle text-success text-truncate">@res.ResortType</span>
+                                <span class="ktg-stars flex-shrink-0">@(new string('★', res.QualityStars))</span>
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@res.Name">@res.Name</h5>
+                            <p class="small text-muted mb-2">@res.Location, @res.Country</p>
+                            <p class="small flex-grow-1">@res.Description</p>
+                            <div class="small text-muted mb-2">
+                                Villas: <strong>@res.VillaQuantity</strong> &bull;
+                                <span class="fw-semibold @(res.IsAvailable && res.VillaQuantity > 0 ? "text-success" : "text-danger")">
+                                    @(res.IsAvailable && res.VillaQuantity > 0 ? "Available" : "Sold Out")
+                                </span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <span class="fw-bold text-primary">$@res.PricePerNight.ToString("N0") <small class="text-muted fw-normal">/night</small></span>
+                                <a asp-controller="Contact" asp-action="Index" asp-route-category="Resort" asp-route-item="@res.Name"
+                                   class="btn btn-sm btn-outline-primary flex-shrink-0">Book Villa</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+
+    @if (Model.TravelOptions.Any())
+    {
+        <h4 class="fw-bold mt-4 mb-3">Transportation Options (@Model.TravelOptions.Count)</h4>
+        <div class="row g-4 mb-4">
+            @foreach (var t in Model.TravelOptions)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="ktg-card">
+                        <img src="@t.ImageUrl" alt="@t.Title" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/travel-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-info-subtle text-info-emphasis text-truncate">@t.TransportType</span>
+                                <span class="ktg-stars flex-shrink-0">@(new string('★', t.QualityStars))</span>
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@t.Title">@t.Title</h5>
+                            <p class="small text-muted mb-2">@t.OriginCity &rarr; @t.DestinationCity (@t.Duration)</p>
+                            <p class="small flex-grow-1">@t.Description</p>
+                            <div class="small text-muted mb-2">
+                                Seats: <strong>@t.SeatQuantity</strong> &bull; Tier: @t.QualityTier &bull;
+                                <span class="fw-semibold @(t.IsAvailable && t.SeatQuantity > 0 ? "text-success" : "text-danger")">
+                                    @(t.IsAvailable && t.SeatQuantity > 0 ? "Available" : "Charter Only")
+                                </span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <span class="fw-bold text-primary">$@t.Price.ToString("N0")</span>
+                                <a asp-controller="Contact" asp-action="Index" asp-route-category="Transportation" asp-route-item="@t.Title"
+                                   class="btn btn-sm btn-outline-primary flex-shrink-0">Order Ticket</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+}

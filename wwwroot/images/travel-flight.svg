@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="280" fill="url(#g)"/>
+  <circle cx="440" cy="90" r="48" fill="#e0f2fe" opacity="0.2"/><path d="M330,150 L495,95 L415,165 L445,205 L395,180 L365,200 L372,165 Z" fill="#e0f2fe" opacity="0.75"/>
+  <rect x="32" y="34" width="175" height="28" rx="14" fill="rgba(255,255,255,0.2)"/>
+  <text x="48" y="53" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#ffffff">PRIORITY FLIGHT</text>
+  <text x="32" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">SkyBridge Air</text>
+  <text x="32" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.85)">Karnel Travel Guide Curated Collection</text>
+</svg>

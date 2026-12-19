@@ -1,0 +1,59 @@
+@model IEnumerable<KarnelTravelGuide.Models.TravelOption>
+@{
+    ViewData["Title"] = "Travel Information";
+    var types = ViewBag.TransportTypes as List<string> ?? new List<string>();
+    string selected = ViewBag.SelectedType as string ?? "All";
+}
+
+<section class="ktg-page-banner">
+    <div class="container">
+        <span class="badge bg-warning text-dark mb-2">Information Guide 2 of 5</span>
+        <h1 class="fw-bold mb-1">Pakistan Travel &amp; Transportation</h1>
+        <p class="mb-0 opacity-75">Domestic flights, Green Line rail, luxury motorway coaches, and coastal boat connections.</p>
+    </div>
+</section>
+
+<section class="py-4">
+    <div class="container">
+        <div class="d-flex flex-wrap gap-2 mb-4">
+            <a asp-action="Travel" class="btn btn-sm @(selected == "All" ? "btn-primary" : "btn-outline-primary")">All Modes</a>
+            @foreach (var t in types)
+            {
+                <a asp-action="Travel" asp-route-transportType="@t"
+                   class="btn btn-sm @(selected == t ? "btn-primary" : "btn-outline-primary")">@t</a>
+            }
+        </div>
+
+        <div class="row g-4">
+            @foreach (var item in Model)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="ktg-card">
+                        <img src="@item.ImageUrl" alt="@item.Title" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/travel-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-info-subtle text-info-emphasis text-truncate">@item.TransportType</span>
+                                @if (item.IsNew)
+                                {
+                                    <span class="ktg-badge-new flex-shrink-0">NEW ROUTE</span>
+                                }
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@item.Title">@item.Title</h5>
+                            <p class="small text-muted mb-2">@item.OriginCity &rarr; @item.DestinationCity &bull; @item.Duration</p>
+                            <p class="small flex-grow-1">@item.Description</p>
+                            <div class="small text-muted mb-2">
+                                Tier: <strong>@item.QualityTier</strong> &bull; Seats: <strong>@item.SeatQuantity</strong> &bull; @item.ScheduleInfo
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <span class="fw-bold text-primary">$@item.Price.ToString("N0")</span>
+                                <a asp-controller="Contact" asp-action="Index" asp-route-category="Transportation" asp-route-item="@item.Title"
+                                   class="btn btn-sm btn-warning fw-semibold flex-shrink-0">Book Transport</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

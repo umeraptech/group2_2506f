@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="280" fill="url(#g)"/>
+  <path d="M60,245 L540,185" stroke="#bae6fd" stroke-width="6" opacity="0.4"/><rect x="290" y="145" width="210" height="52" rx="22" fill="#bae6fd" opacity="0.55"/><circle cx="340" cy="171" r="8" fill="#0f172a" opacity="0.4"/><circle cx="380" cy="171" r="8" fill="#0f172a" opacity="0.4"/><circle cx="420" cy="171" r="8" fill="#0f172a" opacity="0.4"/>
+  <rect x="32" y="34" width="175" height="28" rx="14" fill="rgba(255,255,255,0.2)"/>
+  <text x="48" y="53" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#ffffff">HIGH-SPEED RAIL</text>
+  <text x="32" y="225" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Express Rail</text>
+  <text x="32" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.85)">Karnel Travel Guide Curated Collection</text>
+</svg>

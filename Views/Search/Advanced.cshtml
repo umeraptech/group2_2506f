@@ -1,0 +1,107 @@
+@model KarnelTravelGuide.Models.ViewModels.SearchViewModel
+@{
+    ViewData["Title"] = "Advanced Search";
+}
+
+<section class="ktg-page-banner">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+        <div>
+            <span class="badge bg-warning text-dark mb-2">Precision Filter</span>
+            <h1 class="fw-bold mb-1">Advanced Multi-Criteria Search</h1>
+            <p class="mb-0 opacity-75">
+                Filter across spot types, price bands, quality star ratings, capacity quantities, availability, and custom sort order.
+            </p>
+        </div>
+        <a asp-action="Index" class="btn btn-outline-light flex-shrink-0">&larr; Back to Quick Search</a>
+    </div>
+</section>
+
+<section class="py-4">
+    <div class="container">
+        <form asp-action="Advanced" method="get" class="card border-0 shadow-sm rounded-4 p-4 mb-4">
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <label class="form-label small fw-semibold">Search Keyword / Amenities / Cuisine</label>
+                    <input asp-for="Query" class="form-control" placeholder="e.g., Hunza, Karahi, Resort, Flight, Fort" />
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label small fw-semibold">Service Category</label>
+                    <select asp-for="Category" class="form-select">
+                        <option value="All">All Services</option>
+                        <option value="TouristSpots">Tourist Spots</option>
+                        <option value="Hotels">Hotels</option>
+                        <option value="Restaurants">Restaurants</option>
+                        <option value="Resorts">Resorts</option>
+                        <option value="Travel">Transportation</option>
+                    </select>
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label small fw-semibold">Tourist Spot Type</label>
+                    <select asp-for="SpotCategory" class="form-select">
+                        <option value="">All Spot Types (Beaches, Monuments...)</option>
+                        @foreach (var sc in Model.AvailableSpotCategories)
+                        {
+                            <option value="@sc">@sc</option>
+                        }
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label small fw-semibold">Location / City</label>
+                    <select asp-for="Location" class="form-select">
+                        <option value="">Any Location</option>
+                        @foreach (var loc in Model.AvailableLocations)
+                        {
+                            <option value="@loc">@loc</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label small fw-semibold">Min Price ($)</label>
+                    <input asp-for="MinPrice" type="number" class="form-control" min="0" placeholder="0" />
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label small fw-semibold">Max Price ($)</label>
+                    <input asp-for="MaxPrice" type="number" class="form-control" min="0" placeholder="1000" />
+                </div>
+                <div class="col-md-2">
+                    <label class="form-label small fw-semibold">Min Quality</label>
+                    <select asp-for="MinQuality" class="form-select">
+                        <option value="">Any</option>
+                        <option value="5">5 Stars Only</option>
+                        <option value="4">4+ Stars</option>
+                        <option value="3">3+ Stars</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label small fw-semibold">Min Quantity (Rooms/Villas/Seats)</label>
+                    <input asp-for="MinQuantity" type="number" class="form-control" min="1" placeholder="e.g., 10" />
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label small fw-semibold">Sort Results By</label>
+                    <select asp-for="SortBy" class="form-select">
+                        <option value="relevance">Featured &amp; New Arrivals</option>
+                        <option value="price_asc">Price: Low to High</option>
+                        <option value="price_desc">Price: High to Low</option>
+                        <option value="quality_desc">Highest Quality Rating</option>
+                    </select>
+                </div>
+                <div class="col-md-4 d-flex align-items-end">
+                    <div class="form-check mb-2">
+                        <input asp-for="OnlyAvailable" class="form-check-input" />
+                        <label asp-for="OnlyAvailable" class="form-check-label fw-semibold small">
+                            Show Only Currently Available Listings
+                        </label>
+                    </div>
+                </div>
+                <div class="col-md-4 d-flex align-items-end justify-content-md-end gap-2">
+                    <a asp-action="Advanced" class="btn btn-outline-secondary">Reset</a>
+                    <button type="submit" class="btn btn-primary fw-semibold px-4">Apply Filters</button>
+                </div>
+            </div>
+        </form>
+
+        <partial name="_SearchResultsPartial" model="Model" />
+    </div>
+</section>

@@ -1,0 +1,52 @@
+@model IEnumerable<KarnelTravelGuide.Models.Restaurant>
+@{
+    ViewData["Title"] = "Restaurant Information";
+}
+
+<section class="ktg-page-banner">
+    <div class="container">
+        <span class="badge bg-warning text-dark mb-2">Information Guide 4 of 5</span>
+        <h1 class="fw-bold mb-1">Restaurants &amp; Culinary Directory</h1>
+        <p class="mb-0 opacity-75">Explore Pakistani rooftop dining, heritage havelis, coastal seafood, and traditional grills.</p>
+    </div>
+</section>
+
+<section class="py-4">
+    <div class="container">
+        <div class="row g-4">
+            @foreach (var r in Model)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="ktg-card">
+                        <img src="@r.ImageUrl" alt="@r.Name" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/restaurant-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <div class="d-flex gap-1">
+                                    @if (r.IsNew) { <span class="ktg-badge-new">NEW</span> }
+                                    @if (r.DiscountPercent > 0) { <span class="ktg-badge-discount">-@r.DiscountPercent%</span> }
+                                </div>
+                                <span class="ktg-stars flex-shrink-0">@(new string('★', r.QualityStars))</span>
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@r.Name">@r.Name</h5>
+                            <p class="small text-muted mb-2">@r.Cuisine &bull; @r.Location, @r.Country</p>
+                            <p class="small flex-grow-1">@r.Description</p>
+                            <p class="small text-secondary mb-2"><strong>Signature Dishes:</strong> @r.SignatureDishes</p>
+                            <div class="small text-muted mb-2">
+                                Seating Capacity: <strong>@r.SeatingQuantity</strong> &bull;
+                                <span class="fw-semibold @(r.IsAvailable && r.SeatingQuantity > 0 ? "text-success" : "text-danger")">
+                                    @(r.IsAvailable && r.SeatingQuantity > 0 ? "Tables Open" : "Fully Booked")
+                                </span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <span class="fw-bold text-primary">$@r.AveragePrice.ToString("N0") <small class="text-muted fw-normal">avg/guest</small></span>
+                                <a asp-controller="Contact" asp-action="Index" asp-route-category="Restaurant" asp-route-item="@r.Name"
+                                   class="btn btn-sm btn-warning fw-semibold flex-shrink-0">Book Table</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

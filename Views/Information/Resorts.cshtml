@@ -1,0 +1,52 @@
+@model IEnumerable<KarnelTravelGuide.Models.Resort>
+@{
+    ViewData["Title"] = "Resorts Information";
+}
+
+<section class="ktg-page-banner">
+    <div class="container">
+        <span class="badge bg-warning text-dark mb-2">Information Guide 5 of 5</span>
+        <h1 class="fw-bold mb-1">Luxury &amp; Eco Resorts Directory</h1>
+        <p class="mb-0 opacity-75">Lakefront cottages, pine mountain retreats, ski resorts, and northern eco-lodges across Pakistan.</p>
+    </div>
+</section>
+
+<section class="py-4">
+    <div class="container">
+        <div class="row g-4">
+            @foreach (var res in Model)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="ktg-card">
+                        <img src="@res.ImageUrl" alt="@res.Name" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/resort-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <div class="d-flex gap-1">
+                                    @if (res.IsNew) { <span class="ktg-badge-new">NEW</span> }
+                                    @if (res.DiscountPercent > 0) { <span class="ktg-badge-discount">-@res.DiscountPercent%</span> }
+                                </div>
+                                <span class="ktg-stars flex-shrink-0">@(new string('★', res.QualityStars))</span>
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@res.Name">@res.Name</h5>
+                            <p class="small text-muted mb-2">@res.ResortType &bull; @res.Location, @res.Country</p>
+                            <p class="small flex-grow-1">@res.Description</p>
+                            <p class="small text-secondary mb-2"><strong>Facilities:</strong> @res.Facilities</p>
+                            <div class="small text-muted mb-2">
+                                Villas Available: <strong>@res.VillaQuantity</strong> &bull;
+                                <span class="fw-semibold @(res.IsAvailable && res.VillaQuantity > 0 ? "text-success" : "text-danger")">
+                                    @(res.IsAvailable && res.VillaQuantity > 0 ? "Available" : "Sold Out")
+                                </span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <span class="fw-bold text-primary">$@res.PricePerNight.ToString("N0") <small class="text-muted fw-normal">/night</small></span>
+                                <a asp-controller="Contact" asp-action="Index" asp-route-category="Resort" asp-route-item="@res.Name"
+                                   class="btn btn-sm btn-warning fw-semibold flex-shrink-0">Book Resort</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

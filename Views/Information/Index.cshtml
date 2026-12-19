@@ -1,0 +1,174 @@
+@model KarnelTravelGuide.Models.ViewModels.InformationOverviewViewModel
+@{
+    ViewData["Title"] = "Information Hub";
+}
+
+<section class="ktg-page-banner">
+    <div class="container">
+        <span class="badge bg-warning text-dark mb-2">Travel Directory &amp; Deals</span>
+        <h1 class="fw-bold mb-1">Karnel Travel Information Hub</h1>
+        <p class="mb-0 opacity-75">
+            Access all five travel information guides, newly opened hotels, restaurants &amp; resorts, plus discounted tour packages.
+        </p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <!-- 5 Required Links Section -->
+        <h3 class="fw-bold mb-3">Explore Our 5 Information Guides</h3>
+        <div class="row g-3 row-cols-1 row-cols-md-3 row-cols-lg-5 mb-5">
+            <div class="col">
+                <a class="ktg-info-tile" asp-action="TouristSpots">
+                    <div class="small text-primary fw-bold mb-1">@Model.TouristSpotsCount Locations</div>
+                    <h5 class="fw-bold mb-1">Tourist Spots</h5>
+                    <p class="small text-muted mb-2">Beaches, monuments, mountains &amp; cultural sites.</p>
+                    <span class="small fw-semibold text-primary">View Spots &rarr;</span>
+                </a>
+            </div>
+            <div class="col">
+                <a class="ktg-info-tile" asp-action="Travel">
+                    <div class="small text-info-emphasis fw-bold mb-1">@Model.TravelOptionsCount Routes</div>
+                    <h5 class="fw-bold mb-1">Travel Information</h5>
+                    <p class="small text-muted mb-2">Domestic flights, Green Line rail, coaches &amp; boats.</p>
+                    <span class="small fw-semibold text-primary">View Transport &rarr;</span>
+                </a>
+            </div>
+            <div class="col">
+                <a class="ktg-info-tile" asp-action="Hotels">
+                    <div class="small text-primary fw-bold mb-1">@Model.HotelsCount Hotels</div>
+                    <h5 class="fw-bold mb-1">Hotel Information</h5>
+                    <p class="small text-muted mb-2">Boutique &amp; 5-star city accommodations across Pakistan.</p>
+                    <span class="small fw-semibold text-primary">View Hotels &rarr;</span>
+                </a>
+            </div>
+            <div class="col">
+                <a class="ktg-info-tile" asp-action="Restaurants">
+                    <div class="small text-danger fw-bold mb-1">@Model.RestaurantsCount Dining Spots</div>
+                    <h5 class="fw-bold mb-1">Restaurant Info</h5>
+                    <p class="small text-muted mb-2">Rooftop dining, traditional karahi &amp; coastal grills.</p>
+                    <span class="small fw-semibold text-primary">View Restaurants &rarr;</span>
+                </a>
+            </div>
+            <div class="col">
+                <a class="ktg-info-tile" asp-action="Resorts">
+                    <div class="small text-success fw-bold mb-1">@Model.ResortsCount Resorts</div>
+                    <h5 class="fw-bold mb-1">Resorts Info</h5>
+                    <p class="small text-muted mb-2">Lakefront cottages, pine retreats &amp; eco-lodges.</p>
+                    <span class="small fw-semibold text-primary">View Resorts &rarr;</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Tour Packages & Discounts -->
+        <h3 class="fw-bold mb-3">Special Tour Packages &amp; Discounts</h3>
+        <div class="row g-4 mb-5">
+            @foreach (var pkg in Model.Packages)
+            {
+                <div class="col-md-6">
+                    <div class="ktg-card flex-row flex-wrap flex-sm-nowrap">
+                        <img src="@pkg.ImageUrl" alt="@pkg.Title" class="ktg-card-side-img d-none d-sm-block"
+                             onerror="this.onerror=null;this.src='/images/package-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="ktg-badge-discount">@pkg.DiscountPercent% OFF</span>
+                                <span class="small text-muted">@pkg.DurationDays Days &bull; @pkg.AvailableSlots slots left</span>
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@pkg.Title">@pkg.Title</h5>
+                            <p class="small text-muted mb-2">@pkg.Destination &mdash; @pkg.IncludesSummary</p>
+                            <p class="small flex-grow-1">@pkg.Description</p>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <div>
+                                    <span class="text-muted text-decoration-line-through small">$@pkg.OriginalPrice.ToString("N0")</span>
+                                    <span class="fw-bold fs-5 text-success ms-1">$@pkg.DiscountedPrice.ToString("N0")</span>
+                                </div>
+                                <a asp-controller="Contact" asp-action="Index" asp-route-category="Tour Package" asp-route-item="@pkg.Title"
+                                   class="btn btn-sm btn-warning fw-semibold flex-shrink-0">Book Package</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <!-- Newly Added Hotels, Restaurants & Resorts -->
+        <h3 class="fw-bold mb-3">New Hotels, Restaurants &amp; Resorts</h3>
+        <div class="row g-4">
+            @foreach (var h in Model.NewHotels)
+            {
+                <div class="col-md-4">
+                    <div class="ktg-card">
+                        <img src="@h.ImageUrl" alt="@h.Name" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/hotel-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="ktg-badge-new">NEW HOTEL</span>
+                                @if (h.DiscountPercent > 0)
+                                {
+                                    <span class="ktg-badge-discount">-@h.DiscountPercent%</span>
+                                }
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@h.Name">@h.Name</h5>
+                            <p class="small text-muted mb-2">@h.Location, @h.Country</p>
+                            <p class="small flex-grow-1">@h.Description</p>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <span class="fw-bold text-primary">$@h.PricePerNight.ToString("N0")/night</span>
+                                <a asp-action="Hotels" class="btn btn-sm btn-outline-primary flex-shrink-0">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+            @foreach (var r in Model.NewRestaurants)
+            {
+                <div class="col-md-4">
+                    <div class="ktg-card">
+                        <img src="@r.ImageUrl" alt="@r.Name" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/restaurant-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="ktg-badge-new">NEW RESTAURANT</span>
+                                @if (r.DiscountPercent > 0)
+                                {
+                                    <span class="ktg-badge-discount">-@r.DiscountPercent%</span>
+                                }
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@r.Name">@r.Name</h5>
+                            <p class="small text-muted mb-2">@r.Cuisine &bull; @r.Location, @r.Country</p>
+                            <p class="small flex-grow-1">@r.Description</p>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <span class="fw-bold text-primary">$@r.AveragePrice.ToString("N0") avg</span>
+                                <a asp-action="Restaurants" class="btn btn-sm btn-outline-primary flex-shrink-0">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+            @foreach (var res in Model.NewResorts)
+            {
+                <div class="col-md-4">
+                    <div class="ktg-card">
+                        <img src="@res.ImageUrl" alt="@res.Name" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/resort-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex gap-2 mb-2">
+                                <span class="ktg-badge-new">NEW RESORT</span>
+                                @if (res.DiscountPercent > 0)
+                                {
+                                    <span class="ktg-badge-discount">-@res.DiscountPercent%</span>
+                                }
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@res.Name">@res.Name</h5>
+                            <p class="small text-muted mb-2">@res.ResortType &bull; @res.Location, @res.Country</p>
+                            <p class="small flex-grow-1">@res.Description</p>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <span class="fw-bold text-primary">$@res.PricePerNight.ToString("N0")/night</span>
+                                <a asp-action="Resorts" class="btn btn-sm btn-outline-primary flex-shrink-0">Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

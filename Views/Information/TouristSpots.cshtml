@@ -1,0 +1,59 @@
+@model IEnumerable<KarnelTravelGuide.Models.TouristSpot>
+@{
+    ViewData["Title"] = "Tourist Spots";
+    var categories = ViewBag.Categories as List<string> ?? new List<string>();
+    string selected = ViewBag.SelectedCategory as string ?? "All";
+}
+
+<section class="ktg-page-banner">
+    <div class="container">
+        <span class="badge bg-warning text-dark mb-2">Information Guide 1 of 5</span>
+        <h1 class="fw-bold mb-1">Pakistan Tourist Spots Directory</h1>
+        <p class="mb-0 opacity-75">Explore Pakistan's beaches, Mughal monuments, northern mountains, islands, and cultural heritage sites.</p>
+    </div>
+</section>
+
+<section class="py-4">
+    <div class="container">
+        <div class="d-flex flex-wrap gap-2 mb-4">
+            <a asp-action="TouristSpots" class="btn btn-sm @(selected == "All" ? "btn-primary" : "btn-outline-primary")">All</a>
+            @foreach (var cat in categories)
+            {
+                <a asp-action="TouristSpots" asp-route-category="@cat"
+                   class="btn btn-sm @(selected == cat ? "btn-primary" : "btn-outline-primary")">@cat</a>
+            }
+        </div>
+
+        <div class="row g-4">
+            @foreach (var spot in Model)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="ktg-card">
+                        <img src="@spot.ImageUrl" alt="@spot.Name" class="ktg-card-img"
+                             onerror="this.onerror=null;this.src='/images/spot-default.svg';" />
+                        <div class="ktg-card-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                                <span class="badge bg-primary-subtle text-primary text-truncate">@spot.Category</span>
+                                <span class="ktg-stars flex-shrink-0">@(new string('★', spot.QualityStars))</span>
+                            </div>
+                            <h5 class="fw-bold mb-1 ktg-card-title" title="@spot.Name">@spot.Name</h5>
+                            <p class="small text-muted mb-2">@spot.Location, @spot.Country &bull; Best: @spot.BestSeason</p>
+                            <p class="small flex-grow-1">@spot.Description</p>
+                            <p class="small text-secondary mb-2"><strong>Highlights:</strong> @spot.Highlights</p>
+                            <div class="d-flex justify-content-between align-items-center gap-2 pt-2 border-top">
+                                <div>
+                                    <span class="fw-bold text-primary">$@spot.EntryFee.ToString("N0")</span>
+                                    <span class="badge ms-2 @(spot.IsAvailable ? "bg-success-subtle text-success" : "bg-danger-subtle text-danger")">
+                                        @(spot.IsAvailable ? "Open" : "Seasonal Hold")
+                                    </span>
+                                </div>
+                                <a asp-controller="Contact" asp-action="Index" asp-route-category="Tourist Spot" asp-route-item="@spot.Name"
+                                   class="btn btn-sm btn-warning fw-semibold flex-shrink-0">Order Tour</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
